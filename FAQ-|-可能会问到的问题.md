@@ -5,7 +5,7 @@
 * avsox
 * fanza
 * fc2
-* fc2fan （需要有网站的本地镜像）
+* fc2fan （用于抓取fc2官网下架的影片，需要有网站的本地镜像）
 * javbus
 * javdb
 * javlibrary
