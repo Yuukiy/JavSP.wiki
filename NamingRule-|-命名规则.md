@@ -37,7 +37,7 @@ filename = $num
 | $actress   | 女优     | ```null_for_actress```所设置的值   | 多个女优之间将用英文逗号```,```分隔                                   |
 | $score     | 影片评分 | 0                                  | 10分制，例如```7.81```                                                |
 | $serial    | 系列     | ```null_for_serial```所设置的值    |                                                                       |
-| $label     | 标签系列 | ---                                | 将番号拆分后得到的系列，例如```ABC-123```中的```ABC``` |
+| $label     | 番号系列 | ---                                | 将番号拆分后得到的系列，例如```ABC-123```中的```ABC``` |
 | $director  | 导演     | ```null_for_director```所设置的值  |                                                                       |
 | $producer  | 制作商   | ```null_for_producer```所设置的值  |                                                                       |
 | $publisher | 发行商   | ```null_for_publisher```所设置的值 |                                                                       |
