@@ -18,7 +18,7 @@
 
 **必应翻译**
 
-翻译是Azure认知服务下的一个功能，需要先创建Azure账号，首次创建账号时会赠送200美元额度。创建Azure账号需要一张VISA或者Mastercard的信用卡。
+翻译是Azure认知服务下的一个功能，因此需要先创建Azure账号，首次创建账号时会赠送200美元额度。创建Azure账号需要一张VISA或者Mastercard的信用卡。
 
 创建完账号后，可以参考[Azure官方文档](https://docs.microsoft.com/zh-cn/azure/cognitive-services/translator/translator-how-to-signup)创建翻译器
 
