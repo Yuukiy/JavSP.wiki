@@ -27,14 +27,19 @@
 
 ## 如何抓取JavDB中的FC2影片
 
-抓取JavDB中的FC2影片需要登录，在启用javdb作为FC2类型的影片的抓取器，并且允许软件获取浏览器Cookies的情况下，软件会尝试寻找JavDB站点的Cookies（即用户登录后获取的凭据）。
+抓取JavDB中的FC2影片需要登录，在启用javdb作为FC2类型的影片的抓取器后（默认启用），软件会尝试寻找JavDB站点的Cookies（即用户登录后获取的凭据）。
 
 **为了使此功能正常工作，请在登录JavDB时选中“保持七天登入狀態”。**
 
-此功能只支持Chromium系的浏览器，并且由于很多国产浏览器虽然是基于Chromium，但是做了很多定制化修改，因此无法解析这些浏览器的Cookies。目前支持的有：
+此功能只支持Chromium系的浏览器。由于很多国产浏览器虽然是基于Chromium，但是做了很多定制化修改，因此无法解析这些浏览器的Cookies。目前支持的有：
+
 * Chrome（含正式版、Beta版、Canary版及Chromium）
 * Chromium内核的Edge浏览器
 * Vivaldi浏览器
+
+以多用户模式（多个Profile）使用这些浏览器不会影响Cookies解析，只要任意一个用户登录了JavDB即可。
+
+此外，如果你使用的是绿色版或者各类内置定制化修改版的Chrome，可能也会出现无法解析Cookies的情况。
 
 ## JavDB的Cookies有效期是多久？必须在它的永久域名登录才可以吗？
 
