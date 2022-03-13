@@ -1,9 +1,10 @@
 为了改进部分无码、素人影片的封面裁剪效果，引入了图像识别来检测封面图中的人体/人脸，并据此选择封面的裁剪位置。
 
-预计支持以下人脸检测方法：
-* 百度AI开放平台的人体分析方案
-* face recognition的cnn方法
-* face recognition的hog方法
+配置项中的`ai_engine`用来控制要使用的图像识别方法，可以设置为`baidu`, `cnn`或者`hog`（目前在做的只有`baidu`）。分别对应以下方法：
+* `baidu`: 百度AI开放平台的人体分析方案
+* `cnn`: face recognition的cnn方法
+* `hog`: face recognition的hog方法
+
 
 ## 如何使用百度AI开放平台进行进行人体分析
 
@@ -13,7 +14,7 @@
 * **本项目不提供对百度所提供的服务的任何担保，仅提供以学习为目的的软件功能。与百度AI开放平台相关的功能默认关闭，需要由用户自行开启。**
 
 1. 申请百度AI开放平台的账号
-可以参考 https://jingyan.baidu.com/article/39810a23cbd6a5f737fda625.html 
+可以参考 [百度经验](https://jingyan.baidu.com/article/39810a23cbd6a5f737fda625.html)
 2. 创建人体识别的应用
 3. 将应用的`AppID`, `API Key`和`Secret Key`分别填入配置文件中对应的条目
 ![BaiduAiPlatform](https://raw.githubusercontent.com/Yuukiy/JavSP/master/image/baidu_aip.png)
