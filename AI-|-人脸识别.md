@@ -2,8 +2,8 @@
 
 配置项中的`ai_engine`用来控制要使用的图像识别方法，可以设置为`baidu`, `cnn`或者`hog`（目前在做的只有`baidu`）。分别对应以下方法：
 * `baidu`: 百度AI开放平台的人体分析方案
-* `cnn`: [https://github.com/ageitgey/face_recognition](face_recognition)的cnn方法
-* `hog`: [https://github.com/ageitgey/face_recognition](face_recognition)的hog方法
+* `cnn`: [face_recognition](https://github.com/ageitgey/face_recognition)的cnn方法
+* `hog`: [face_recognition](https://github.com/ageitgey/face_recognition)的hog方法
 
 
 ## 如何使用百度AI开放平台进行进行人体分析
