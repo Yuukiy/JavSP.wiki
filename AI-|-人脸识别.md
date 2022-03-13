@@ -16,5 +16,6 @@
 1. 申请百度AI开放平台的账号
 可以参考 [百度经验](https://jingyan.baidu.com/article/39810a23cbd6a5f737fda625.html)
 2. 创建人体识别的应用
-3. 将应用的`AppID`, `API Key`和`Secret Key`分别填入配置文件中对应的条目
+3. 将配置文件中的`ai_engine`设置为`baidu`
+4. 将应用的`AppID`, `API Key`和`Secret Key`分别填入配置文件中对应的条目
 ![BaiduAiPlatform](https://raw.githubusercontent.com/Yuukiy/JavSP/master/image/baidu_aip.png)
