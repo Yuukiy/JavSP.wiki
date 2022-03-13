@@ -4,7 +4,8 @@
 * `baidu`: 百度AI开放平台的人体分析方案
 * `cnn`: [face_recognition](https://github.com/ageitgey/face_recognition)的cnn方法
 * `hog`: [face_recognition](https://github.com/ageitgey/face_recognition)的hog方法
-之前实现的`OpenCV`方案，由于默认数据集的识别效果不好，而且素人、无码影片封面普遍存在水印、马赛克、图片角度不正等情况，进一步导致识别准确度降低，因此计划弃用
+
+之前实现的OpenCV方案，由于默认数据集的识别效果不好，而且素人、无码影片封面普遍存在水印、马赛克、图片角度不正等情况，进一步导致识别准确度降低，因此计划弃用
 
 ## 如何使用百度AI开放平台进行进行人体分析
 
