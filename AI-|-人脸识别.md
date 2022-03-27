@@ -48,7 +48,7 @@
 
   [[img/FC2-2689543_poster.jpg]]
 
-* 非常规封面
+* 非常规人像
 
   [[img/hyouka_poster.jpg]]
 
