@@ -28,25 +28,27 @@
 如果你有保存多个配置的需求（例如有码影片和无码影片使用不同的整理规则），也建议只保留一个`JavSP.exe`，通过命令行参数来指定不同的配置文件，这样的话缓存结果是共用的。
 
 ## 效果预览
-（以下为带有调试标记的效果图，实际运行中会根据红框线裁剪成poster海报，不会带有调试标记）
+公开Wiki不宜放裸露的图片，因此选取了一些不同类型的正常图片作为效果演示
 
-单人
+以下为带有调试标记的效果图，实际运行中会根据红框线裁剪成poster海报，不会带有调试标记
 
-[[img/yuukiy-1_poster.jpg]]
+* 单人
 
-竖版
+  [[img/yuukiy-1_poster.jpg]]
 
-[[img/yuukiy-2_poster.jpg]]
+* 竖版
 
-带动作
+  [[img/yuukiy-2_poster.jpg]]
 
-[[img/yuukiy-3_poster.jpg]]
+* 带动作
 
-多人
+  [[img/yuukiy-3_poster.jpg]]
 
-[[img/FC2-2689543_poster.jpg]]
+* 多人
 
-非常规封面
+  [[img/FC2-2689543_poster.jpg]]
 
-[[img/hyouka_poster.jpg]]
+* 非常规封面
+
+  [[img/hyouka_poster.jpg]]
 
