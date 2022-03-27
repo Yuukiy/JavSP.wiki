@@ -1,6 +1,6 @@
 为了改进部分无码、素人影片的封面裁剪效果，引入了图像识别来检测封面图中的人体/人脸，并据此选择封面的裁剪位置。
 
-配置项中的`ai_engine`用来控制要使用的图像识别方法，可以设置为`baidu`, `cnn`或者`hog`（目前在做的只有`baidu`）。分别对应以下方法：
+配置项中的`ai_engine`用来控制要使用的图像识别方法，可以设置为`baidu`, `cnn`或者`hog`（目前开发完成的只有`baidu`）。分别对应以下方法：
 * `baidu`: 百度AI开放平台的人体分析方案
 * `cnn`: [face_recognition](https://github.com/ageitgey/face_recognition)的cnn方法
 * `hog`: [face_recognition](https://github.com/ageitgey/face_recognition)的hog方法
