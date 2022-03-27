@@ -22,3 +22,27 @@
 3. 将配置文件中的`ai_engine`设置为`baidu`
 4. 将应用的`AppID`, `API Key`和`Secret Key`分别填入配置文件中对应的条目
 ![BaiduAiPlatform](https://raw.githubusercontent.com/Yuukiy/JavSP/master/image/baidu_aip.png)
+
+## 效果预览
+（以下为带有调试标记的效果图，实际运行中会根据红框线裁剪成poster海报，不会带有调试标记）
+
+单人
+
+[[img/yuukiy-1_poster.jpg]]
+
+竖版
+
+[[img/yuukiy-2_poster.jpg]]
+
+带动作
+
+[[img/yuukiy-3_poster.jpg]]
+
+多人
+
+[[img/FC2-2689543_poster.jpg]]
+
+非常规封面
+
+[[img/hyouka_poster.jpg]]
+
