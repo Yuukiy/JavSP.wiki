@@ -23,6 +23,10 @@
 4. 将应用的`AppID`, `API Key`和`Secret Key`分别填入配置文件中对应的条目
 ![BaiduAiPlatform](https://raw.githubusercontent.com/Yuukiy/JavSP/master/image/baidu_aip.png)
 
+注：为了避免重复请求，软件会在本地缓存已经识别过的图片的AI分析结果，结果保存在`JavSP.exe`所在目录下的`data`文件夹内，缓存文件名为`baidu_aip.cache.json`。最好不要删除此文件，否则会导致所有图片都需要重新发到百度服务器进行分析。
+
+如果你有保存多个配置的需求（例如有码影片和无码影片使用不同的整理规则），也建议只保留一个`JavSP.exe`，通过命令行参数来指定不同的配置文件，这样的话缓存结果是共用的。
+
 ## 效果预览
 （以下为带有调试标记的效果图，实际运行中会根据红框线裁剪成poster海报，不会带有调试标记）
 
