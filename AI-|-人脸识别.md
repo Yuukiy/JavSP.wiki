@@ -21,7 +21,7 @@
 2. 创建`人体分析`应用
 3. 将配置文件中的`ai_engine`设置为`baidu`
 4. 将应用的`AppID`, `API Key`和`Secret Key`分别填入配置文件中对应的条目
-![BaiduAiPlatform](https://raw.githubusercontent.com/Yuukiy/JavSP/master/image/baidu_aip.png)
+  [[img/baidu_aip.png]]
 
 注：为了避免重复请求，软件会在本地缓存已经识别过的图片的AI分析结果，结果保存在`JavSP.exe`所在目录下的`data`文件夹内，缓存文件名为`baidu_aip.cache.json`。最好不要删除此文件，否则会导致所有图片都需要重新发到百度服务器进行分析。
 
