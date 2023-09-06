@@ -36,9 +36,11 @@ normal = airav,avsox,javbus,javdb,javlib,jav321,mgstage,prestige
 
 ## 如何抓取JavDB中的FC2影片
 
-抓取JavDB中的FC2影片需要登录，在启用javdb作为FC2类型的影片的抓取器后（默认启用），软件会尝试寻找JavDB站点的Cookies（即用户登录后获取的凭据）。
+JavDB已经将FC2影片设置为在浏览器端仅限VIP访问，在启用javdb作为FC2类型的影片的抓取器后，软件会先尝试获取你在JavDB的Cookies（用户登录后获取的凭据），如果你是VIP则可以正常抓取（不推荐专门开VIP）。
 
-**为了使此功能正常工作，请在登录JavDB时选中“保持七天登入狀態”。**
+如果获取不到有效Cookie或者不是VIP，软件会自动转为从搜索页面抓取影片，这种模式下能获得的内容信息有限，不过总胜过一无所获。
+
+**如果你是VIP，请在登录JavDB时选中“保持七天登入狀態”。**
 
 此功能只支持Chromium系的浏览器。由于很多国产浏览器虽然是基于Chromium，但是做了很多定制化修改，因此无法解析这些浏览器的Cookies。目前支持的有：
 
