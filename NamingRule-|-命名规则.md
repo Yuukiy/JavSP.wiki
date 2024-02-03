@@ -33,6 +33,7 @@ filename = $num
 	              IPX-177-poster.jpg
 	              IPX-177.nfo
 
+**注意：从1.7版本开始，为了获得在不同的媒体服务器之间的最大兼容性，新增了配置`media_servers`并且默认为最大兼容模式(`universal`)，此时命名规则不会对封面和NFO文件生效。如果你希望封面和NFO也遵循命名规则，需要把此配置改为`jellyfin`**
 
 支持的变量如下：
 
