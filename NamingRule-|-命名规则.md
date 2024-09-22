@@ -4,12 +4,12 @@
 [NamingRule]
 output_folder = #整理完成
 # 存放影片、封面等文件的文件夹路径
-save_dir = $actor/[$num] $title
+save_dir = $actress/[$num] $title
 # 影片、封面、nfo信息文件等的文件名将基于下面的规则来创建
 filename = $num
 ```
 上面的配置中
-- ```$actor```, ```$num```, ```$title```等就是变量
+- ```$actress```, ```$num```, ```$title```等就是变量
 - ```/```用作路径分隔符，软件将据此创建文件夹层次结构
 - 首尾的空格将会被删除，但是规则中间的空格会被保留（如```[$num]```和```$title```中间的空格）
 - 出现的其他字符串将原样保留
@@ -62,7 +62,7 @@ filename = $num
 ***`$censor` \*\****: 你可以通过在配置文件的`save_dir`中使用此变量，将有码和无码影片整理到不同文件夹。例如
 ```ini
 # 存放影片、封面等文件的文件夹路径
-save_dir = $censor/$actor/[$num]
+save_dir = $censor/$actress/[$num]
 ```
 
 ## 一些建议
