@@ -5,6 +5,12 @@
 
 请前往[软件发布页](https://github.com/Yuukiy/JavSP/releases/latest)下载。
 
+### 使用Workflow打包的二进制软件包
+
+https://github.com/Yuukiy/JavSP/actions/workflows/cx_freeze.yml
+
+这里可以找到最新的二进制包，但是并未发布，所以程序不稳定。
+
 ### 从源代码运行
 1. 请先确保您已经安装[Poetry](https://python-poetry.org/)构建系统。
 
