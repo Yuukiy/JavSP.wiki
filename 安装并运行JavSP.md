@@ -9,7 +9,7 @@
 
 https://github.com/Yuukiy/JavSP/actions/workflows/cx_freeze.yml
 
-这里可以找到最新的二进制包，但是并未发布，所以程序不稳定。
+这里可以找到最新的二进制包，但是由于未发布，不保证没有bug。
 
 ### 从源代码运行
 1. 请先确保您已经安装[Poetry](https://python-poetry.org/)构建系统。
