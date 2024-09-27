@@ -16,7 +16,7 @@ https://github.com/Yuukiy/JavSP/actions/workflows/cx_freeze.yml
 
 ```
 pipx install poetry
-poetry self add poetry-dynamic-versioning #安装poetry-dynamic-versioning以动态生成版本号。
+poetry self add poetry-dynamic-versioning #动态生成版本号
 ```
 2. 克隆本项目：
 ```
