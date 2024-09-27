@@ -1,3 +1,31 @@
+
+
+
+### 使用二进制软件包
+
+请前往[软件发布页](https://github.com/Yuukiy/JavSP/releases/latest)下载。
+
+### 从源代码运行
+1. 请先确保您已经安装[Poetry](https://python-poetry.org/)构建系统。
+
+```
+pipx install poetry
+poetry self add poetry-dynamic-versioning #安装poetry-dynamic-versioning以动态生成版本号。
+```
+2. 克隆本项目：
+```
+git clone https://github.com/Yuukiy/JavSP.git
+cd JavSP
+```
+
+4. 使用poetry构建
+```
+poetry install
+poetry run javsp
+```
+
+### 使用Docker
+
 可使用以下指令直接运行JavSP：
 ```sh
 podman run -it --rm \
